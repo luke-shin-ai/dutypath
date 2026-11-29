@@ -420,7 +420,8 @@ swap is refused instead of offered. Both need Playwright, which the dev extras
 do not install because a plain `pytest` run should not depend on a browser:
 `pip install playwright && playwright install chromium`. The screenshots under
 `docs/demo/screenshots/` are their output, including the shipment as declared
-and after the swap at both widths.
+and after the swap at both widths. Running either script writes those
+screenshots again, so `git status` may list them as changed after a check.
 
 ## The benchmark
 
@@ -565,7 +566,8 @@ exchange rate, says so, and treats the consignment as needing the approval.
 ## What it uses, and what was used to build it
 
 **Relate features in the product.** Two engines, one of them in the tab.
-`relate-db` 1.2.0 is what the CLI, the MCP server and the scripts open: single
+`relate-db` 1.2.0 or later is what the CLI, the MCP server and the scripts open,
+and `pytest` passes on 1.4.0 too, the version a fresh install resolves to: single
 file mode, no server, `store/dutypath-rules.rl` read only, every read through one
 module (`src/dutypath/store.py`). `@relate/relate-wasm` 1.3.0 is the same engine
 compiled for the browser, and the demo page runs it in a worker to rebuild the
