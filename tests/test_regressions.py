@@ -372,7 +372,7 @@ def test_read_cypher_still_reads_and_a_literal_is_not_a_clause(store_path):
 
 
 def test_a_backtick_identifier_does_not_hide_the_write_after_it():
-    # The review of 400338a sent these statements: the scanner read the
+    # The review of 64736f9 sent these statements: the scanner read the
     # apostrophe inside the backtick identifier as an opening string literal,
     # swallowed the code up to the next apostrophe, and returned a read.
     attacks = {
