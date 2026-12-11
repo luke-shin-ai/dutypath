@@ -45,7 +45,7 @@ In a browser, with nothing to install:
 The page root, **https://luke-shin-ai.github.io/dutypath/**, forwards there.
 
 A 1:54 film of that page, including the one checkbox that moves all three
-markets, is at **https://youtu.be/sAqXXtUU5JU**. The film carries no subtitles
+markets, is at **https://youtu.be/BdgmBC0fOIo**. The film carries no subtitles
 burned into the picture; the same 35 cues ship as an English caption track, so
 the player's CC button turns them on and off.
 
