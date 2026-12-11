@@ -44,8 +44,10 @@ In a browser, with nothing to install:
 **https://luke-shin-ai.github.io/dutypath/demo/**
 The page root, **https://luke-shin-ai.github.io/dutypath/**, forwards there.
 
-A 1:46 film of that page, including the one checkbox that moves all three
-markets, is at **https://youtu.be/ZEyvClqo9HY**.
+A 1:54 film of that page, including the one checkbox that moves all three
+markets, is at **https://youtu.be/sAqXXtUU5JU**. The film carries no subtitles
+burned into the picture; the same 35 cues ship as an English caption track, so
+the player's CC button turns them on and off.
 
 The five shipment files under `fixtures/` are synthetic. They were written to
 exercise a rule and they name no company, no client and no real shipment; the

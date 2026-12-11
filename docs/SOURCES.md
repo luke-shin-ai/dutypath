@@ -53,6 +53,15 @@ stored, because they answer differently for the same good. A cell reading `U`
 is the schedule's own mark for a line excluded from the commitment for that
 partner.
 
+Japan prints nine digit tariff lines, so every code in this schedule is nine
+digits long: `392690029` is the schedule's own line 3926.90-029, "Other", under
+heading 3926.90, and the last three digits are that line's own block, printed
+029. The Korea row for it has a base rate of 3.9 percent and prints 2.1 percent
+in year 5, the pair the Japan card shows. The same line also carries a row for
+ASEAN, Australia and New Zealand, which a Korean shipment does not read. The
+extractor removes punctuation only, so the nine digits a line prints are the
+nine digits stored.
+
 **The EU schedule, Annex 2-A**, supplied 1,726 CN eight digit lines in the
 three chapters with a base rate and a staging category. The schedule exists in
 two downloads: the English copy (`a3d545173a4c6ca59dd33afaf4bf5bb13278cedbbe4d77148d55dcc0c814f9da`,
